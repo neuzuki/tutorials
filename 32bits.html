@@ -1,0 +1,251 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Neu Tutoriales!</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+    background:
+        radial-gradient(ellipse at 50% 0%, #25234b 0%, transparent 55%),
+        #0c0c16;
+    padding: 25px;
+    overflow-x: hidden;
+}
+
+.container {
+    width: 100%;
+    max-width: 430px;
+    text-align: center;
+    animation: appear 1s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.avatar {
+    width: 112px;
+    height: 112px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #a78bfa;
+    box-shadow: 0 0 30px #8b5cf680;
+    margin-bottom: 18px;
+    animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-9px); }
+}
+
+h1 {
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: -1px;
+    background: linear-gradient(90deg, #c4b5fd, #67e8f9);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    margin-bottom: 9px;
+}
+
+.subtitle {
+    color: #9999b0;
+    font-size: 14px;
+    margin-bottom: 32px;
+}
+
+.downloads {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.download-btn {
+    position: relative;
+    display: flex;
+    align-items: center;
+    text-align: left;
+    text-decoration: none;
+    color: white;
+    padding: 17px 20px;
+    border-radius: 17px;
+    border: 1px solid #ffffff20;
+    overflow: hidden;
+    transition: transform .3s, box-shadow .3s;
+    animation: slideUp .7s ease both;
+}
+
+.download-btn:nth-child(2) { animation-delay: .1s; }
+.download-btn:nth-child(3) { animation-delay: .2s; }
+.download-btn:nth-child(4) { animation-delay: .3s; }
+
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.download-btn:hover {
+    transform: translateY(-5px) scale(1.025);
+    box-shadow: 0 10px 30px #0005;
+}
+
+.download-btn:active {
+    transform: scale(.97);
+}
+
+.icon {
+    width: 45px;
+    height: 45px;
+    flex-shrink: 0;
+    display: grid;
+    place-items: center;
+    border-radius: 13px;
+    background: #ffffff25;
+    font-size: 23px;
+    margin-right: 15px;
+}
+
+.info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.name {
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.version {
+    font-size: 12px;
+    color: #ffffffb5;
+}
+
+.arrow {
+    margin-left: auto;
+    font-size: 20px;
+    opacity: .8;
+}
+
+.shizuku {
+    background: linear-gradient(110deg, #5141a8, #8464e8);
+}
+
+.install {
+    background: linear-gradient(110deg, #087d87, #19b6a6);
+}
+
+.armbat {
+    background: linear-gradient(110deg, #b34c36, #e18a46);
+}
+
+.device {
+    background: linear-gradient(110deg, #2454a6, #448be0);
+}
+
+.footer {
+    margin-top: 35px;
+    color: #65657e;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.footer span {
+    color: #a78bfa;
+}
+</style>
+</head>
+
+<body>
+
+<main class="container">
+
+    <img
+        class="avatar"
+        src="https://cdn.discordapp.com/attachments/1550343266661040179/1576819460524998667/976d1154a929faef30f13ac87b68367e.jpg?ex=6b0e4f0f&is=6b0cfd8f&hm=d3514148a575b082c32439dd2fceabdc4c8b9814567e3dc75755e3d25be36714&"
+        alt="Neu Avatar"
+    >
+
+    <h1>Neu Tutoriales!</h1>
+    <p class="subtitle">Hola, estáis viendo algo que uso para algunos vídeos, generalmente esto está algo vibecodded namás para cambiar algunas cosas (el diseño), ya bueno, se les quiere mucho, muah</p>
+
+    <section class="downloads">
+
+        <a class="download-btn shizuku"
+           href="https://apkpure.net/es/shizuku-app/moe.shizuku.privileged.api/download/13.5.4.r1061.a428ad3"
+           target="_blank" rel="noopener">
+            <div class="icon">🎄</div>
+            <div class="info">
+                <span class="name">Shizuku</span>
+                <span class="version">Versión 13.5.4</span>
+            </div>
+            <span class="arrow">↗</span>
+        </a>
+
+        <a class="download-btn install"
+           href="https://github.com/zacharee/InstallWithOptions"
+           target="_blank" rel="noopener">
+            <div class="icon">🍡</div>
+            <div class="info">
+                <span class="name">Install With Options</span>
+                <span class="version">GitHub Repository</span>
+            </div>
+            <span class="arrow">↗</span>
+        </a>
+
+        <a class="download-btn armbat"
+           href="https://github.com/dima-xd/armbat"
+           target="_blank" rel="noopener">
+            <div class="icon">🍭</div>
+            <div class="info">
+                <span class="name">Armbat</span>
+                <span class="version">GitHub Repository</span>
+            </div>
+            <span class="arrow">↗</span>
+        </a>
+
+        <a class="download-btn device"
+           href="https://play.google.com/store/apps/details?id=devsground.deviceinformations"
+           target="_blank" rel="noopener">
+            <div class="icon">🌸</div>
+            <div class="info">
+                <span class="name">Device Information Specs</span>
+                <span class="version">Found it on PlayStore!</span>
+            </div>
+            <span class="arrow">↗</span>
+        </a>
+
+    </section>
+
+    <footer class="footer">
+        MADE WITH <span>♥</span> - Neuzuki/NeumoniK/Spunky
+    </footer>
+
+</main>
+
+</body>
+</html>
